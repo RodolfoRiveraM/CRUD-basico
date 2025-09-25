@@ -185,17 +185,14 @@
           },
           "number": {
             "type": "number",
-            "format": "float",
-            "nullable": true
+            "format": "float"
           },
           "date": {
             "type": "string",
-            "format": "date-time",
-            "nullable": true
+            "format": "date-time"
           },
           "status": {
-            "type": "boolean",
-            "nullable": true
+            "type": "boolean"
           }
         },
         "additionalProperties": false
